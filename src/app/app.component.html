@@ -1,1 +1,7 @@
+@if (isLoggedIn()) {
+  <nav class="navbar navbar-light bg-light px-3">
+    <a routerLink="/students" class="navbar-brand mb-0 h1">Library students</a>
+    <button class="btn btn-outline-secondary" type="button" (click)="logout()">Logout</button>
+  </nav>
+}
 <router-outlet/>
